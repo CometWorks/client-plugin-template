@@ -82,7 +82,7 @@ plugin folder:
 | `net48`   | `<Pulsar>/Legacy/Local/<PluginName>/`          |
 | `net10.0` | `<Pulsar>/Interim/Local/<PluginName>/`         |
 
-The DLL is copied as `plugin.dll`, its symbols as `plugin.pdb` and the PluginHub registration
+The DLL is copied as `plugin.dll`, its symbols as `plugin.pdb` and the Pulsar Hub registration
 XML from the repository root as `plugin.xml`, so Pulsar shows the plugin under its friendly name
 and honours the runtime and platform restrictions declared there.
 
@@ -126,7 +126,7 @@ deployment too.
 
 - Start the game with the `Interim.exe` Pulsar executable with the `-sources` command line option.
 - Click on the Sources button in Pulsar's dialog, then set up a development folder for your plugin.
-- Make sure to fill in the PluginHub registration XML (`YourPluginName.xml` in this repo) and load that as well.
+- Make sure to fill in the Pulsar Hub registration XML (`YourPluginName.xml` in this repo) and load that as well.
 - Select `Debug` mode and run `Interim.exe`, then attach the debugger. That should allow debugging your plugin.
 - Select `Release` mode to test exactly how Pulsar will build and run your plugin on the player's machine.
 - The registered development folder shows up as a plugin you can select in the plugin list and save into a profile.
@@ -173,5 +173,5 @@ Please consider using [CometWorks/skills](https://github.com/CometWorks/skills) 
 
 - Always consider finding a new maintainer, ask around at least once.
 - If you ever abandon the project, then make it clear on its GitHub page.
-- Abandoned projects should be made hidden on PluginHub.
+- Abandoned projects should be made hidden on Pulsar Hub.
 - Keep the code available on GitHub, so it can be forked and continued by others.
